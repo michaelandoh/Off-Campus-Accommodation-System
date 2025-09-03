@@ -1,0 +1,54 @@
+# Error Pages
+ErrorDocument 404 /nan_ana/404.php
+ErrorDocument 403 /nan_ana/error.php?type=403&code=403
+ErrorDocument 500 /nan_ana/error.php?type=500&code=500
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options nosniff
+    Header always set X-Frame-Options DENY
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Prevent access to sensitive files
+<Files "*.log">
+    Require all denied
+</Files>
+
+<Files "*.sql">
+    Require all denied
+</Files>
+
+<Files ".env">
+    Require all denied
+</Files>
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Redirect www to non-www (optional)
+# RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+# RewriteRule ^(.*)$ http://%1/$1 [R=301,L]
+
+# Force HTTPS (uncomment for production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Prevent direct access to includes directory
+RewriteRule ^includes/ - [F,L]
+
+# Allow access to test files
+RewriteRule ^test_pages\.php$ - [L]
+RewriteRule ^simple_test\.php$ - [L]
+
+# Prevent direct access to logs directory
+RewriteRule ^logs/ - [F,L]
+
+# Prevent direct access to database directory
+RewriteRule ^database/ - [F,L]
+
+# Custom error handling for PHP errors
+php_flag display_errors off
+php_flag log_errors on
+php_value error_log logs/php_errors.log 

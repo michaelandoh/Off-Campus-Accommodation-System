@@ -1,0 +1,9 @@
+[01-Aug-2025 14:16:07 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\login.php:18) in C:\wamp64\www\nan_ana\includes\config.php on line 47
+[01-Aug-2025 14:16:07 UTC] PHP Stack trace:
+[01-Aug-2025 14:16:07 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\login.php:0
+[01-Aug-2025 14:17:52 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\login.php:13) in C:\wamp64\www\nan_ana\includes\config.php on line 47
+[01-Aug-2025 14:17:52 UTC] PHP Stack trace:
+[01-Aug-2025 14:17:52 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\login.php:0
+[01-Aug-2025 14:18:17 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\login.php:13) in C:\wamp64\www\nan_ana\includes\config.php on line 47
+[01-Aug-2025 14:18:17 UTC] PHP Stack trace:
+[01-Aug-2025 14:18:17 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\login.php:0

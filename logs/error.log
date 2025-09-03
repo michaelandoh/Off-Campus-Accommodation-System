@@ -1,0 +1,151 @@
+[2025-08-01 14:23:13] [SECURITY] Failed login attempt for email: amponsahaid@gmail.com
+[01-Aug-2025 14:23:24 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 14:23:24 UTC] PHP Stack trace:
+[01-Aug-2025 14:23:24 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[01-Aug-2025 14:24:22 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 14:24:22 UTC] PHP Stack trace:
+[01-Aug-2025 14:24:22 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[01-Aug-2025 14:26:29 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 14:26:29 UTC] PHP Stack trace:
+[01-Aug-2025 14:26:29 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\student_dashboard.php:0
+[01-Aug-2025 14:27:59 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 14:27:59 UTC] PHP Stack trace:
+[01-Aug-2025 14:27:59 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[01-Aug-2025 15:18:04 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 15:18:04 UTC] PHP Stack trace:
+[01-Aug-2025 15:18:04 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[01-Aug-2025 20:37:19 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 20:37:19 UTC] PHP Stack trace:
+[01-Aug-2025 20:37:19 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\student_dashboard.php:0
+[01-Aug-2025 20:38:17 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 20:38:17 UTC] PHP Stack trace:
+[01-Aug-2025 20:38:17 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[01-Aug-2025 20:40:17 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[01-Aug-2025 20:40:17 UTC] PHP Stack trace:
+[01-Aug-2025 20:40:17 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[02-Aug-2025 15:32:45 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[02-Aug-2025 15:32:45 UTC] PHP Stack trace:
+[02-Aug-2025 15:32:45 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[02-Aug-2025 15:55:28 UTC] PHP Fatal error:  Cannot redeclare redirect() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:42) in C:\wamp64\www\nan_ana\includes\config.php on line 42
+[02-Aug-2025 15:55:28 UTC] PHP Stack trace:
+[02-Aug-2025 15:55:28 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[02-Aug-2025 16:05:02 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 8
+[02-Aug-2025 16:05:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[02-Aug-2025 16:05:02 UTC] PHP Stack trace:
+[02-Aug-2025 16:05:02 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[02-Aug-2025 16:05:02 UTC] PHP   2. header($header = 'Location: ../login.php') C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:8
+[02-Aug-2025 16:05:02 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:2)', $errfile = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php', $errline = 8) C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:8
+[02-Aug-2025 16:05:02 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[2025-08-02 16:07:48] [SECURITY] Failed login attempt for email: amponshaid@gmail.com
+[03-Aug-2025 19:44:50 UTC] Error [8192]: number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\wamp64\www\nan_ana\dashboard\system_stats.php on line 119
+[03-Aug-2025 19:44:50 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[03-Aug-2025 19:44:50 UTC] PHP Stack trace:
+[03-Aug-2025 19:44:50 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\system_stats.php:0
+[03-Aug-2025 19:44:50 UTC] PHP   2. number_format($num = NULL) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[03-Aug-2025 19:44:50 UTC] PHP   3. customErrorHandler($errno = 8192, $errstr = 'number_format(): Passing null to parameter #1 ($num) of type float is deprecated', $errfile = 'C:\\wamp64\\www\\nan_ana\\dashboard\\system_stats.php', $errline = 119) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[03-Aug-2025 19:44:50 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[03-Aug-2025 20:01:32 UTC] Exception: Call to undefined function logUserActivity() in C:\wamp64\www\nan_ana\listings\add_property.php on line 54
+[03-Aug-2025 20:01:32 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[03-Aug-2025 20:01:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[03-Aug-2025 20:01:32 UTC] PHP Stack trace:
+[03-Aug-2025 20:01:32 UTC] PHP   1. customExceptionHandler($exception = class Error { protected $message = 'Call to undefined function logUserActivity()'; private string $string = ''; protected $code = 0; protected string $file = 'C:\\wamp64\\www\\nan_ana\\listings\\add_property.php'; protected int $line = 54; private array $trace = []; private ?Throwable $previous = NULL }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[03-Aug-2025 20:01:32 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[03-Aug-2025 20:01:32 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:2)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[03-Aug-2025 20:01:32 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[03-Aug-2025 20:02:43 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 8
+[03-Aug-2025 20:02:43 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[03-Aug-2025 20:02:43 UTC] PHP Stack trace:
+[03-Aug-2025 20:02:43 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[03-Aug-2025 20:02:43 UTC] PHP   2. header($header = 'Location: ../login.php') C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:8
+[03-Aug-2025 20:02:43 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:2)', $errfile = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php', $errline = 8) C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:8
+[03-Aug-2025 20:02:43 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[05-Aug-2025 06:27:35 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[05-Aug-2025 06:27:35 UTC] PHP Stack trace:
+[05-Aug-2025 06:27:35 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:0
+[05-Aug-2025 06:27:35 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:4
+[05-Aug-2025 06:46:34 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[05-Aug-2025 06:46:34 UTC] PHP Stack trace:
+[05-Aug-2025 06:46:34 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:0
+[05-Aug-2025 06:46:34 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:4
+[06-Aug-2025 19:54:41 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[06-Aug-2025 19:54:41 UTC] PHP Stack trace:
+[06-Aug-2025 19:54:41 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:0
+[06-Aug-2025 19:54:41 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:4
+[11-Aug-2025 21:27:42 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[11-Aug-2025 21:27:42 UTC] PHP Stack trace:
+[11-Aug-2025 21:27:42 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:0
+[11-Aug-2025 21:27:42 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_verification.php:4
+[13-Aug-2025 14:32:28 UTC] Error [8192]: number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\wamp64\www\nan_ana\dashboard\system_stats.php on line 119
+[13-Aug-2025 14:32:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:2) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[13-Aug-2025 14:32:28 UTC] PHP Stack trace:
+[13-Aug-2025 14:32:28 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\system_stats.php:0
+[13-Aug-2025 14:32:28 UTC] PHP   2. number_format($num = NULL) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[13-Aug-2025 14:32:28 UTC] PHP   3. customErrorHandler($errno = 8192, $errstr = 'number_format(): Passing null to parameter #1 ($num) of type float is deprecated', $errfile = 'C:\\wamp64\\www\\nan_ana\\dashboard\\system_stats.php', $errline = 119) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[13-Aug-2025 14:32:28 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[13-Aug-2025 16:15:05 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[13-Aug-2025 16:15:05 UTC] PHP Stack trace:
+[13-Aug-2025 16:15:05 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\manage_verifications.php:0
+[13-Aug-2025 16:15:05 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\manage_verifications.php:4
+[13-Aug-2025 16:16:08 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[13-Aug-2025 16:16:08 UTC] PHP Stack trace:
+[13-Aug-2025 16:16:08 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[13-Aug-2025 16:16:08 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:4
+[13-Aug-2025 16:17:20 UTC] PHP Fatal error:  Cannot redeclare isLoggedIn() (previously declared in C:\wamp64\www\nan_ana\includes\config.php:47) in C:\wamp64\www\nan_ana\includes\auth.php on line 34
+[13-Aug-2025 16:17:20 UTC] PHP Stack trace:
+[13-Aug-2025 16:17:20 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:0
+[13-Aug-2025 16:17:20 UTC] PHP   2. include() C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php:4
+[2025-08-13 16:57:04] [SECURITY] Landlord login attempt with pending verification: amponsahaida63@gmail.com
+[2025-08-13 17:00:08] [SECURITY] Landlord login attempt with pending verification: amponsahaida63@gmail.com
+[2025-08-13 17:00:18] [SECURITY] Landlord login attempt with pending verification: amponsahaida63@gmail.com
+[2025-08-13 17:00:28] [SECURITY] Landlord login attempt with pending verification: amponsahaida63@gmail.com
+[2025-08-13 17:00:34] [SECURITY] Landlord login attempt with pending verification: amponsahaida63@gmail.com
+[2025-08-14 18:49:30] [SECURITY] Failed login attempt for email: amponsahaida63@gmail.com
+[15-Aug-2025 11:00:11 UTC] Error [8192]: number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\wamp64\www\nan_ana\dashboard\system_stats.php on line 119
+[15-Aug-2025 11:00:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 11:00:11 UTC] PHP Stack trace:
+[15-Aug-2025 11:00:11 UTC] PHP   1. {main}() C:\wamp64\www\nan_ana\dashboard\system_stats.php:0
+[15-Aug-2025 11:00:11 UTC] PHP   2. number_format($num = NULL) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[15-Aug-2025 11:00:11 UTC] PHP   3. customErrorHandler($errno = 8192, $errstr = 'number_format(): Passing null to parameter #1 ($num) of type float is deprecated', $errfile = 'C:\\wamp64\\www\\nan_ana\\dashboard\\system_stats.php', $errline = 119) C:\wamp64\www\nan_ana\dashboard\system_stats.php:119
+[15-Aug-2025 11:00:11 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:14:03 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\student_dashboard.php on line 64
+[15-Aug-2025 20:14:03 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[15-Aug-2025 20:14:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 20:14:03 UTC] PHP Stack trace:
+[15-Aug-2025 20:14:03 UTC] PHP   1. customExceptionHandler($exception = class PDOException { protected $message = 'SQLSTATE[42S02]: Base table or view not found: 1146 Table \'homeaway.bookings\' doesn\'t exist'; private string ${Exception}string = ''; protected $code = '42S02'; protected string $file = 'C:\\wamp64\\www\\nan_ana\\dashboard\\student_dashboard.php'; protected int $line = 64; private array ${Exception}trace = [0 => [...]]; private ?Throwable ${Exception}previous = NULL; public ?array $errorInfo = [0 => '42S02', 1 => 1146, 2 => 'Table \'homeaway.bookings\' doesn\'t exist'] }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[15-Aug-2025 20:14:03 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:14:03 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:4)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:14:03 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:16:46 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 206
+[15-Aug-2025 20:16:46 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[15-Aug-2025 20:16:46 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 20:16:46 UTC] PHP Stack trace:
+[15-Aug-2025 20:16:46 UTC] PHP   1. customExceptionHandler($exception = class PDOException { protected $message = 'SQLSTATE[42S02]: Base table or view not found: 1146 Table \'homeaway.bookings\' doesn\'t exist'; private string ${Exception}string = ''; protected $code = '42S02'; protected string $file = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php'; protected int $line = 206; private array ${Exception}trace = [0 => [...]]; private ?Throwable ${Exception}previous = NULL; public ?array $errorInfo = [0 => '42S02', 1 => 1146, 2 => 'Table \'homeaway.bookings\' doesn\'t exist'] }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[15-Aug-2025 20:16:46 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:16:46 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:4)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:16:46 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:17:24 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 206
+[15-Aug-2025 20:17:24 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[15-Aug-2025 20:17:24 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 20:17:24 UTC] PHP Stack trace:
+[15-Aug-2025 20:17:24 UTC] PHP   1. customExceptionHandler($exception = class PDOException { protected $message = 'SQLSTATE[42S02]: Base table or view not found: 1146 Table \'homeaway.bookings\' doesn\'t exist'; private string ${Exception}string = ''; protected $code = '42S02'; protected string $file = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php'; protected int $line = 206; private array ${Exception}trace = [0 => [...]]; private ?Throwable ${Exception}previous = NULL; public ?array $errorInfo = [0 => '42S02', 1 => 1146, 2 => 'Table \'homeaway.bookings\' doesn\'t exist'] }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[15-Aug-2025 20:17:24 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:17:24 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:4)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:17:24 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:18:04 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\manage_bookings.php on line 87
+[15-Aug-2025 20:27:13 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 206
+[15-Aug-2025 20:27:13 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[15-Aug-2025 20:27:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 20:27:13 UTC] PHP Stack trace:
+[15-Aug-2025 20:27:13 UTC] PHP   1. customExceptionHandler($exception = class PDOException { protected $message = 'SQLSTATE[42S02]: Base table or view not found: 1146 Table \'homeaway.bookings\' doesn\'t exist'; private string ${Exception}string = ''; protected $code = '42S02'; protected string $file = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php'; protected int $line = 206; private array ${Exception}trace = [0 => [...]]; private ?Throwable ${Exception}previous = NULL; public ?array $errorInfo = [0 => '42S02', 1 => 1146, 2 => 'Table \'homeaway.bookings\' doesn\'t exist'] }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[15-Aug-2025 20:27:13 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:27:13 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:4)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:27:13 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:27:27 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\landlord_dashboard.php on line 206
+[15-Aug-2025 20:27:27 UTC] Error [2]: Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 54
+[15-Aug-2025 20:27:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\wamp64\www\nan_ana\includes\header.php:4) in C:\wamp64\www\nan_ana\includes\error_handler.php on line 29
+[15-Aug-2025 20:27:27 UTC] PHP Stack trace:
+[15-Aug-2025 20:27:27 UTC] PHP   1. customExceptionHandler($exception = class PDOException { protected $message = 'SQLSTATE[42S02]: Base table or view not found: 1146 Table \'homeaway.bookings\' doesn\'t exist'; private string ${Exception}string = ''; protected $code = '42S02'; protected string $file = 'C:\\wamp64\\www\\nan_ana\\dashboard\\landlord_dashboard.php'; protected int $line = 206; private array ${Exception}trace = [0 => [...]]; private ?Throwable ${Exception}previous = NULL; public ?array $errorInfo = [0 => '42S02', 1 => 1146, 2 => 'Table \'homeaway.bookings\' doesn\'t exist'] }) C:\wamp64\www\nan_ana\includes\error_handler.php:0
+[15-Aug-2025 20:27:27 UTC] PHP   2. header($header = 'Location: /nan_ana/error.php?type=exception') C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:27:27 UTC] PHP   3. customErrorHandler($errno = 2, $errstr = 'Cannot modify header information - headers already sent by (output started at C:\\wamp64\\www\\nan_ana\\includes\\header.php:4)', $errfile = 'C:\\wamp64\\www\\nan_ana\\includes\\error_handler.php', $errline = 54) C:\wamp64\www\nan_ana\includes\error_handler.php:54
+[15-Aug-2025 20:27:27 UTC] PHP   4. header($header = 'Location: /nan_ana/error.php?type=system') C:\wamp64\www\nan_ana\includes\error_handler.php:29
+[15-Aug-2025 20:27:45 UTC] Exception: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'homeaway.bookings' doesn't exist in C:\wamp64\www\nan_ana\dashboard\manage_bookings.php on line 87
